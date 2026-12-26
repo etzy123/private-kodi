@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="script.thuisbioscoop" name="Thuisbioscoop" version="1.2.1" provider-name="Jelle">
+<addon id="script.thuisbioscoop" name="Home Cinema" version="1.3.0" provider-name="Jelle">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -12,8 +12,8 @@
     </extension>
     <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Indeling voor Arctic Fuse 3, met back-up en herstel</summary>
-        <description lang="en_GB">Zet een rustige indeling met Home, Films, sferen, Ontdek en Series in Arctic Fuse 3. Maakt eerst een back-up die je altijd kunt terugzetten.</description>
+        <summary lang="en_GB">A movie-first layout for Arctic Fuse 3, with backup and restore</summary>
+        <description lang="en_GB">Sets up Home, Movies, moods, Discover and Shows in Arctic Fuse 3. Your original layout is backed up first and can always be restored.</description>
         <platform>all</platform>
         <assets><icon>icon.png</icon></assets>
         <license>GPL-3.0-or-later</license>
