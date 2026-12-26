@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="script.thuisbioscoop" name="Thuisbioscoop" version="1.0.0" provider-name="Jelle">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Indeling voor Arctic Fuse 3, met back-up en herstel</summary>
+        <description lang="en_GB">Zet een rustige indeling met Home, Films, Series, Mijn lijst en Zoeken in Arctic Fuse 3. Maakt eerst een back-up die je altijd kunt terugzetten.</description>
+        <platform>all</platform>
+        <assets><icon>icon.png</icon></assets>
+        <license>GPL-3.0-or-later</license>
+    </extension>
+</addon>
+<addon id="repository.thuisbioscoop" name="Thuisbioscoop repository" version="1.0.0" provider-name="Jelle">
+    <extension point="xbmc.addon.repository" name="Thuisbioscoop repository">
+        <dir>
+            <info compressed="false">https://etzy123.github.io/private-kodi/addons.xml</info>
+            <checksum>https://etzy123.github.io/private-kodi/addons.xml.md5</checksum>
+            <datadir zip="true">https://etzy123.github.io/private-kodi/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Updates voor Thuisbioscoop</summary>
+        <description lang="en_GB">Updates voor Thuisbioscoop</description>
+        <platform>all</platform>
+    </extension>
+</addon>
+</addons>
