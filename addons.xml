@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="script.thuisbioscoop" name="Home Cinema" version="1.5.2" provider-name="Jelle">
+<addon id="script.thuisbioscoop" name="Home Cinema" version="1.6.0" provider-name="Jelle">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true"/>
     </requires>
     <extension point="xbmc.python.script" library="default.py">
         <provides>executable</provides>
@@ -11,6 +12,14 @@
         <provides>video</provides>
     </extension>
     <extension point="xbmc.service" library="service.py"/>
+    <extension point="kodi.context.item">
+        <menu id="kodi.core.main">
+            <item library="context.py">
+                <label>Add to Trakt watchlist</label>
+                <visible>[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow)] + System.HasAddon(plugin.video.themoviedb.helper)</visible>
+            </item>
+        </menu>
+    </extension>
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">A movie-first layout for Arctic Fuse 3, with backup and restore</summary>
         <description lang="en_GB">Sets up Home, Movies, moods, Discover and Shows in Arctic Fuse 3. Your original layout is backed up first and can always be restored.</description>
