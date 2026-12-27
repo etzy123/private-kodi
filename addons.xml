@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="script.thuisbioscoop" name="Home Cinema" version="1.7.1" provider-name="Jelle">
+<addon id="script.thuisbioscoop" name="Home Cinema" version="1.7.2" provider-name="Jelle">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true"/>
