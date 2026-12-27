@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="script.thuisbioscoop" name="Home Cinema" version="1.6.0" provider-name="Jelle">
+<addon id="script.thuisbioscoop" name="Home Cinema" version="1.6.1" provider-name="Jelle">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true"/>
@@ -16,7 +16,7 @@
         <menu id="kodi.core.main">
             <item library="context.py">
                 <label>Add to Trakt watchlist</label>
-                <visible>[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow)] + System.HasAddon(plugin.video.themoviedb.helper)</visible>
+                <visible>[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow)] + System.HasAddon(plugin.video.themoviedb.helper) + String.IsEmpty(ListItem.Property(thuisbioscoop))</visible>
             </item>
         </menu>
     </extension>
